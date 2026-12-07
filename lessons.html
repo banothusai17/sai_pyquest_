@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Python Lessons</title>
+</head>
+<body>
+
+<h1>Python Lessons</h1>
+
+{% if lessons %}
+
+    {% for lesson in lessons %}
+
+        <div style="
+            border:1px solid #ccc;
+            padding:15px;
+            margin:15px;
+            border-radius:10px;
+        ">
+
+            <h2>{{ lesson.title }}</h2>
+
+            <a href="/lesson/{{ lesson.id }}">
+                Read Lesson
+            </a>
+
+        </div>
+
+    {% endfor %}
+
+{% else %}
+
+    <h2>No lessons available.</h2>
+
+{% endif %}
+
+</body>
+</html>
